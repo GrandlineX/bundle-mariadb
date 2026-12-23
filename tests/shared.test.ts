@@ -11,4 +11,5 @@ const options: Parameters<typeof TestLib.testTransaction>[0] = {
 TestLib.testTransaction(options);
 TestLib.testSQL(options);
 TestLib.testQuery(options);
+TestLib.testQueue(options);
 TestLib.testSchema(options);
