@@ -1,6 +1,10 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+### Changed
+- The npm package no longer contains `CHANGELOG.md`, it is in the repository
+
 ## [4.0.0-alpha.1] - Unreleased
 First version, with the functions of the other database bundles of version 4.
 ### Added
