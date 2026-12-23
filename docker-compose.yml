@@ -1,0 +1,18 @@
+services:
+  dev-db:
+    image: mariadb:11.8
+    volumes:
+      # Not a folder in ./data, Docker would create it as root and the tests write there
+      - db:/var/lib/mysql
+    env_file:
+      - .env
+    ports:
+      - "3307:3306"
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  db:
