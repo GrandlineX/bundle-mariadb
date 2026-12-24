@@ -1,0 +1,137 @@
+<!DOCTYPE html><html class="default" lang="en" data-base="./"><head><meta charset="utf-8"/><meta http-equiv="x-ua-compatible" content="IE=edge"/><title>@grandlinex/bundle-mariadb - v4.0.0</title><meta name="description" content="Documentation for @grandlinex/bundle-mariadb"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="assets/style.css"/><link rel="stylesheet" href="assets/highlight.css"/><script defer src="assets/main.js"></script><script async src="assets/icons.js" id="tsd-icons-script"></script><script async src="assets/search.js" id="tsd-search-script"></script><script async src="assets/navigation.js" id="tsd-nav-script"></script></head><body><script>document.documentElement.dataset.theme = localStorage.getItem("tsd-theme") || "os";document.body.style.display="none";setTimeout(() => window.app?app.showPage():document.body.style.removeProperty("display"),500)</script><header class="tsd-page-toolbar">
+<div class="tsd-toolbar-contents container"><a href="index.html" class="title">@grandlinex/bundle-mariadb - v4.0.0</a>
+<div id="tsd-toolbar-links"><a href="https://www.grandlinex.com/docs/packages/bundle-mariadb/">Documentation</a><a href="https://github.com/GrandlineX/bundle-mariadb">GitHub</a></div><button id="tsd-search-trigger" class="tsd-widget" aria-label="Search"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-search"></use></svg></button><dialog id="tsd-search" aria-label="Search"><input role="combobox" id="tsd-search-input" aria-controls="tsd-search-results" aria-autocomplete="list" aria-expanded="true" autocapitalize="off" autocomplete="off" placeholder="Search the docs" maxLength="100"/>
+<ul role="listbox" id="tsd-search-results"></ul>
+<div id="tsd-search-status" aria-live="polite" aria-atomic="true">
+<div>Preparing search index...</div></div></dialog><a href="#" class="tsd-widget menu" id="tsd-toolbar-menu-trigger" data-toggle="menu" aria-label="Menu"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-menu"></use></svg></a></div></header>
+<div class="container container-main">
+<div class="col-content">
+<div class="tsd-page-title">
+<h1>@grandlinex/bundle-mariadb - v4.0.0</h1></div>
+<div class="tsd-panel tsd-typography"><h1 id="grandlinex-mariadb-bundle" class="tsd-anchor-link">GrandLineX MariaDB Bundle<a href="#grandlinex-mariadb-bundle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h1>
+<blockquote>
+<p>MariaDB for the entities of GrandLineX</p>
+</blockquote>
+<p><a href="https://www.npmjs.com/package/@grandlinex/bundle-mariadb"><img src="https://img.shields.io/npm/v/@grandlinex/bundle-mariadb?logo=npm" alt="npm"></a>
+<a href="https://github.com/GrandlineX/bundle-mariadb"><img src="https://img.shields.io/badge/GitHub-bundle--mariadb-181717?logo=github" alt="GitHub"></a>
+<a href="LICENSE"><img src="https://img.shields.io/npm/l/@grandlinex/bundle-mariadb" alt="License"></a></p>
+<p><a href="https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-mariadb"><img src="https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-mariadb&amp;metric=alert_status" alt="Quality Gate"></a>
+<a href="https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-mariadb"><img src="https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-mariadb&amp;metric=coverage" alt="Coverage"></a>
+<a href="https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-mariadb"><img src="https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-mariadb&amp;metric=reliability_rating" alt="Reliability"></a>
+<a href="https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-mariadb"><img src="https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-mariadb&amp;metric=security_rating" alt="Security"></a>
+<a href="https://sonarcloud.io/summary/overall?id=GrandlineX_bundle-mariadb"><img src="https://sonarcloud.io/api/project_badges/measure?project=GrandlineX_bundle-mariadb&amp;metric=sqale_rating" alt="Maintainability"></a></p>
+<p><strong><a href="https://www.grandlinex.com/docs/packages/bundle-mariadb/">Documentation</a></strong> · <a href="https://www.grandlinex.com/bundle-mariadb/">API reference</a> · <a href="media/CHANGELOG.md">Changelog</a></p>
+<p>Part of <a href="https://www.grandlinex.com/">GrandLineX</a>, a modular TypeScript framework for servers and desktop apps.</p>
+<p>All GrandLineX packages in a project need the same major and minor version.</p>
+<h2 id="install" class="tsd-anchor-link">Install<a href="#install" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<pre><code class="sh"><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">install</span><span class="hl-1"> </span><span class="hl-2">@grandlinex/core</span><span class="hl-1"> </span><span class="hl-2">@grandlinex/bundle-mariadb</span>
+</code><button type="button">Copy</button></pre>
+
+<h2 id="usage" class="tsd-anchor-link">Usage<a href="#usage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<pre><code class="ts"><span class="hl-3">import</span><span class="hl-1"> { </span><span class="hl-4">CoreKernel</span><span class="hl-1">, </span><span class="hl-4">CoreModule</span><span class="hl-1"> } </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@grandlinex/core&#39;</span><span class="hl-1">;</span><br/><span class="hl-3">import</span><span class="hl-1"> { </span><span class="hl-4">MariaCon</span><span class="hl-1"> } </span><span class="hl-3">from</span><span class="hl-1"> </span><span class="hl-2">&#39;@grandlinex/bundle-mariadb&#39;</span><span class="hl-1">;</span><br/><br/><span class="hl-5">class</span><span class="hl-1"> </span><span class="hl-6">Shop</span><span class="hl-1"> </span><span class="hl-5">extends</span><span class="hl-1"> </span><span class="hl-6">CoreKernel</span><span class="hl-1">&lt;</span><span class="hl-6">any</span><span class="hl-1">&gt; {</span><br/><span class="hl-1">  </span><span class="hl-5">constructor</span><span class="hl-1">() {</span><br/><span class="hl-1">    </span><span class="hl-5">super</span><span class="hl-1">({ </span><span class="hl-4">appName:</span><span class="hl-1"> </span><span class="hl-2">&#39;Shop&#39;</span><span class="hl-1">, </span><span class="hl-4">appCode:</span><span class="hl-1"> </span><span class="hl-2">&#39;shop&#39;</span><span class="hl-1"> });</span><br/><span class="hl-1">    </span><span class="hl-5">this</span><span class="hl-1">.</span><span class="hl-0">setBaseModule</span><span class="hl-1">(</span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">CoreModule</span><span class="hl-1">(</span><span class="hl-5">this</span><span class="hl-1">, (</span><span class="hl-4">mod</span><span class="hl-1">) </span><span class="hl-5">=&gt;</span><span class="hl-1"> </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">MariaCon</span><span class="hl-1">(</span><span class="hl-4">mod</span><span class="hl-1">, </span><span class="hl-2">&#39;0&#39;</span><span class="hl-1">)));</span><br/><span class="hl-1">  }</span><br/><span class="hl-1">}</span><br/><br/><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-5">new</span><span class="hl-1"> </span><span class="hl-0">Shop</span><span class="hl-1">().</span><span class="hl-0">start</span><span class="hl-1">();</span>
+</code><button type="button">Copy</button></pre>
+
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MARIADB_HOST</code></td>
+<td>Host of the server</td>
+</tr>
+<tr>
+<td><code>MARIADB_PORT</code></td>
+<td>Port of the server, usually 3306</td>
+</tr>
+<tr>
+<td><code>MARIADB_USER</code></td>
+<td>Name of the user</td>
+</tr>
+<tr>
+<td><code>MARIADB_PASSWORD</code></td>
+<td>Password of the user</td>
+</tr>
+<tr>
+<td><code>MARIADB_DATABASE</code></td>
+<td>Name of the database. Without it <code>DB_SCHEMA</code>, or else the <code>appCode</code></td>
+</tr>
+<tr>
+<td><code>MARIADB_MAX_CON</code></td>
+<td>Most connections at the same time, 10 by default</td>
+</tr>
+</tbody>
+</table>
+<p>All modules of an app share one database and one pool, the tables start with the name of
+their module. A missing database is created if the user is allowed to.</p>
+<p>Tested with MariaDB 11.8. MySQL is not supported.</p>
+<h2 id="differences-to-the-other-databases" class="tsd-anchor-link">Differences to the other databases<a href="#differences-to-the-other-databases" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<ul>
+<li>
+<p><strong>Changes of tables cannot be undone.</strong> MariaDB saves an open transaction before it
+changes a table. An update that fails starts again from its beginning with the next
+start. The functions of <code>CoreDBUpdate</code> skip what is done already. Put your own changes
+of values into <code>once</code>:</p>
+<pre><code class="ts"><span class="hl-4">async</span><span class="hl-1"> </span><span class="hl-0">perform</span><span class="hl-1">() {</span><br/><span class="hl-1">  </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-5">this</span><span class="hl-1">.</span><span class="hl-0">addColumn</span><span class="hl-1">(</span><span class="hl-2">&#39;Product&#39;</span><span class="hl-1">, </span><span class="hl-2">&#39;price&#39;</span><span class="hl-1">, { </span><span class="hl-4">fill:</span><span class="hl-1"> </span><span class="hl-7">0</span><span class="hl-1"> });</span><br/><span class="hl-1">  </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-5">this</span><span class="hl-1">.</span><span class="hl-0">once</span><span class="hl-1">(</span><span class="hl-2">&#39;double-prices&#39;</span><span class="hl-1">, </span><span class="hl-5">async</span><span class="hl-1"> () </span><span class="hl-5">=&gt;</span><span class="hl-1"> {</span><br/><span class="hl-1">    </span><span class="hl-3">await</span><span class="hl-1"> </span><span class="hl-5">this</span><span class="hl-1">.</span><span class="hl-0">sql</span><span class="hl-2">`UPDATE </span><span class="hl-5">${</span><span class="hl-5">this</span><span class="hl-8">.</span><span class="hl-0">table</span><span class="hl-8">(</span><span class="hl-2">&#39;Product&#39;</span><span class="hl-8">)</span><span class="hl-5">}</span><span class="hl-2"> SET price = price * 2`</span><span class="hl-1">;</span><br/><span class="hl-1">  });</span><br/><span class="hl-1">  </span><span class="hl-3">return</span><span class="hl-1"> </span><span class="hl-5">true</span><span class="hl-1">;</span><br/><span class="hl-1">}</span>
+</code><button type="button">Copy</button></pre>
+
+</li>
+<li>
+<p><strong>Texts in keys have at most 255 characters.</strong> Fields with the <code>dataType</code> <code>string</code> or
+<code>text</code> have no limit, unless they are part of a key, a constraint or an index. Longer
+values are refused there, they are not cut off.</p>
+</li>
+<li>
+<p><strong>Words of SQL need quotes in your own SQL</strong>, for example <code>`order`</code>. The functions
+of the entities do that for you.</p>
+</li>
+<li>
+<p>Your own SQL returns <code>BIGINT</code> and <code>COUNT(*)</code> as <code>bigint</code>, and <code>DECIMAL</code> as text. Fields
+of entities are always numbers.</p>
+</li>
+<li>
+<p>A foreign key always has an index, also with <code>index: false</code>.</p>
+</li>
+</ul>
+<p>As with the other databases, texts are compared exactly, <code>||</code> connects texts and dates are
+stored in UTC.</p>
+<h2 id="development" class="tsd-anchor-link">Development<a href="#development" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p>The tests need a database, Docker starts one on port 3307:</p>
+<pre><code class="sh"><span class="hl-0">cp</span><span class="hl-1"> </span><span class="hl-2">.env.example</span><span class="hl-1"> </span><span class="hl-2">.env</span><br/><span class="hl-0">cp</span><span class="hl-1"> </span><span class="hl-2">.env.example</span><span class="hl-1"> </span><span class="hl-2">tests/.env</span><br/><span class="hl-0">docker</span><span class="hl-1"> </span><span class="hl-2">compose</span><span class="hl-1"> </span><span class="hl-2">up</span><span class="hl-1"> </span><span class="hl-5">-d</span><span class="hl-1"> </span><span class="hl-5">--wait</span><br/><span class="hl-0">npm</span><span class="hl-1"> </span><span class="hl-2">test</span>
+</code><button type="button">Copy</button></pre>
+
+<p><code>docker compose down -v</code> stops it and deletes its data.</p>
+<h2 id="license" class="tsd-anchor-link">License<a href="#license" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="assets/icons.svg#icon-anchor"></use></svg></a></h2>
+<p><a href="media/LICENSE">BSD-3-Clause</a></p>
+</div></div>
+<div class="col-sidebar">
+<div class="page-menu">
+<div class="tsd-navigation settings">
+<details class="tsd-accordion"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>Settings</h3></summary>
+<div class="tsd-accordion-details">
+<div class="tsd-filter-visibility"><span class="settings-label">Member Visibility</span>
+<ul id="tsd-filter-options">
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-protected" name="protected"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Protected</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-inherited" name="inherited" checked/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>Inherited</span></label></li>
+<li class="tsd-filter-item"><label class="tsd-filter-input"><input type="checkbox" id="tsd-filter-external" name="external"/><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect class="tsd-checkbox-background" width="30" height="30" x="1" y="1" rx="6" fill="none"></rect><path class="tsd-checkbox-checkmark" d="M8.35422 16.8214L13.2143 21.75L24.6458 10.25" stroke="none" stroke-width="3.5" stroke-linejoin="round" fill="none"></path></svg><span>External</span></label></li></ul></div>
+<div class="tsd-theme-toggle"><label class="settings-label" for="tsd-theme">Theme</label><select id="tsd-theme"><option value="os">OS</option><option value="light">Light</option><option value="dark">Dark</option></select></div></div></details></div>
+<details open class="tsd-accordion tsd-page-navigation"><summary class="tsd-accordion-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="assets/icons.svg#icon-chevronDown"></use></svg>
+<h3>On This Page</h3></summary>
+<div class="tsd-accordion-details"><a href="#grandlinex-mariadb-bundle"><span>Grand<wbr/>Line<wbr/>X <wbr/>Maria<wbr/>DB <wbr/>Bundle</span></a>
+<ul>
+<li><a href="#install"><span>Install</span></a></li>
+<li><a href="#usage"><span>Usage</span></a></li>
+<li><a href="#differences-to-the-other-databases"><span>Differences to the other databases</span></a></li>
+<li><a href="#development"><span>Development</span></a></li>
+<li><a href="#license"><span>License</span></a></li></ul></div></details></div>
+<div class="site-menu">
+<nav id="tsd-sidebar-links" class="tsd-navigation"><a href="https://www.grandlinex.com/docs/packages/bundle-mariadb/" class="tsd-nav-link">Documentation</a><a href="https://github.com/GrandlineX/bundle-mariadb" class="tsd-nav-link">GitHub</a></nav>
+<nav class="tsd-navigation"><a href="modules.html">@grandlinex/bundle-mariadb - v4.0.0</a>
+<ul class="tsd-small-nested-navigation" id="tsd-nav-container">
+<li>Loading...</li></ul></nav></div></div></div><footer>
+<p class="tsd-generator">Generated using <a href="https://typedoc.org/" target="_blank">TypeDoc</a></p></footer>
+<div class="overlay"></div></body></html>
